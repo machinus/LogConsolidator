@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LogConsolidator", "LogConsolidator\LogConsolidator.csproj", "{5BA20923-A397-4ECB-865D-9AD463A0CE17}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LogConsolidator.Tests", "LogConsolidator.Tests\LogConsolidator.Tests.csproj", "{8A4B6CAB-AC0F-434B-A093-5DE6E4029DB6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5BA20923-A397-4ECB-865D-9AD463A0CE17}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5BA20923-A397-4ECB-865D-9AD463A0CE17}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5BA20923-A397-4ECB-865D-9AD463A0CE17}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5BA20923-A397-4ECB-865D-9AD463A0CE17}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8A4B6CAB-AC0F-434B-A093-5DE6E4029DB6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8A4B6CAB-AC0F-434B-A093-5DE6E4029DB6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8A4B6CAB-AC0F-434B-A093-5DE6E4029DB6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8A4B6CAB-AC0F-434B-A093-5DE6E4029DB6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
